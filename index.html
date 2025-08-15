@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Rhyming Time! 🎵</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Fun Rhyming Time! 🎵</h1>
+            <p>Let's make words that sound the same!</p>
+        </header>
+
+        <main>
+            <div class="game-section">
+                <div class="word-display">
+                    <h2>Find words that rhyme with:</h2>
+                    <div class="target-word" id="targetWord">cat</div>
+                </div>
+
+                <div class="options-grid" id="optionsGrid">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+
+                <div class="feedback" id="feedback"></div>
+
+                <div class="controls">
+                    <button id="nextWord" class="btn btn-primary">Next Word! 🚀</button>
+                    <button id="hint" class="btn btn-secondary">Give me a hint! 💡</button>
+                </div>
+
+                <div class="score-display">
+                    <span>Score: <span id="score">0</span></span>
+                    <span>Level: <span id="level">1</span></span>
+                </div>
+            </div>
+
+            <div class="fun-facts">
+                <h3>Did you know? 🤔</h3>
+                <p id="funFact">Rhyming helps you learn to read and write!</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for little learners!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
